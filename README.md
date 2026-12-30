@@ -1,5 +1,7 @@
 # Investment Calculator
 
+**Live demo:** https://ziadhanii.github.io/Investment-Calculator/
+
 An interactive investment calculator web application that computes annual investment projections—including interest earned, total interest, invested capital, and end-of-year value—based on user-provided initial investment, annual contribution, expected return, and duration.
 
 ## Technologies Used
