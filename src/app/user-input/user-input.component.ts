@@ -1,21 +1,22 @@
-import { Component, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 
 import { InvestmentService } from '../investment.service';
 
 @Component({
   selector: 'app-user-input',
+  changeDetection: ChangeDetectionStrategy.OnPush,
   imports: [FormsModule],
   templateUrl: './user-input.component.html',
   styleUrl: './user-input.component.css',
 })
 export class UserInputComponent {
-  enteredInitialInvestment = signal('0');
-  enteredAnnualInvestment = signal('0');
-  enteredExpectedReturn = signal('5');
-  enteredDuration = signal('10');
+  readonly enteredInitialInvestment = signal('0');
+  readonly enteredAnnualInvestment = signal('0');
+  readonly enteredExpectedReturn = signal('5');
+  readonly enteredDuration = signal('10');
 
-  constructor(private investmentService: InvestmentService) { }
+  private readonly investmentService = inject(InvestmentService);
 
   onSubmit() {
     this.investmentService.calculateInvestmentResults({
