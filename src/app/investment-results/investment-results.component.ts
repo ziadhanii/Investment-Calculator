@@ -6,7 +6,6 @@ import { Component, computed } from '@angular/core';
   selector: 'app-investment-results',
   templateUrl: './investment-results.component.html',
   styleUrl: './investment-results.component.css',
-  standalone: false
 })
 export class InvestmentResultsComponent {
 
