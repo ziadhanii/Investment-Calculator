@@ -6,10 +6,10 @@ An interactive investment calculator web application that computes annual invest
 
 ## Technologies Used
 
-- **Angular 19** (`@angular/core`, `@angular/forms`, `@angular/router`)
-- **TypeScript** (~5.7)
-- **RxJS** (~7.8)
-- **Angular CLI** (19.1.7)
+- **Angular 22** (`@angular/core`, `@angular/forms`, `@angular/router`)
+- **TypeScript** (~6.0)
+- **RxJS** (~7.8.0)
+- **Angular CLI** (22.3.2)
 
 ## Project Structure
 
