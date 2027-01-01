@@ -19,6 +19,14 @@ An interactive investment calculator web application that computes annual invest
 - `src/app/investment.service.ts` — Service handling investment calculation logic
 - `src/app/investment-input.model.ts` — TypeScript model for investment input data
 
+## Screenshots
+
+The calculator, annotated. Images live in `docs/screenshots`.
+
+| | |
+|:--:|:--:|
+| <img src="docs/screenshots/calculator-form.png" alt="Fill in the four values, then press Calculate." width="420"> | <img src="docs/screenshots/results-table.png" alt="The table gives investment value, interest per year, total interest and invested capital for each year." width="420"> |
+
 ## Getting Started
 
 1. **Install dependencies:**
